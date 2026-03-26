@@ -1,0 +1,51 @@
+*{
+    font-family: Inter;
+    font-weight: 300;
+}
+
+:root{
+    background-color: #000;
+    color:#fff ;
+}
+
+.main{
+    width:50%;
+    margin: 150px auto;
+}
+
+.inputField{
+    color:#fff;
+    font-size: 24px;
+    font-style: normal;
+    font-weight: 300;
+    line-height: normal;
+    border: none;
+    padding: 10px;
+    background-color: transparent;
+    border-bottom: 1px solid white;
+
+}
+
+.inputField:focus{
+    outline: none;
+}
+body{
+    background-color: #000;
+    display: block;
+}
+
+header>h1{
+    color: #fff;
+}
+
+.submitButton{
+
+    appearance: auto;
+    width: 200px;
+    height: 50px;
+    background-color: #fff;
+    font-size: 24px;
+    font-style: normal;
+    line-height: normal;
+
+}
